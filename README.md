@@ -204,14 +204,14 @@ https://vercel.com/
 ## 📬 Connect With Me
 
 <p align="center">
-  <a href="https://www.instagram.com/hitesh.ofc/">
-    <img src="https://img.shields.io/badge/Instagram-hitesh.ofc-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  <a href="https://www.instagram.com/hitesh.ofc">
+    <img src="https://img.shields.io/badge/Instagram-@hitesh.ofc-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
   <a href="mailto:hiteshkoul225@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Gmail-hiteshkoul225%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
   <a href="https://github.com/ershseth225-blip">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Hitesh%20Sai%20Koul-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
