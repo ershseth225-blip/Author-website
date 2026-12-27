@@ -40,7 +40,7 @@ function App() {
 
         <div className="hero-image">
           <img
-            src="images/bookcover.png"
+            src="/images/bookcover.png"
             alt="Maybe I Should Have Never Met You book cover"
           />
         </div>
@@ -98,7 +98,7 @@ function App() {
         <div className="book-content">
           <div className="book-image">
             <img
-              src="images/bookcover.png"
+              src="/images/bookcover.png"
               alt="Book cover of Maybe I Should Have Never Met You"
             />
           </div>
