@@ -1,102 +1,114 @@
-# ✍️ Author Portfolio Website
+# ✍️ Hitesh Sai Koul — Author Portfolio Website
 
-<p align="center">
-  <b>A Personal Author Website to Showcase Books, Stories, and the Creative Journey of a Writer.</b>
-</p>
+\<p align="center">   \<a href="[https://kaisera-umber.vercel.app/](https://kaisera-umber.vercel.app/)">     \<img src="[https://img.shields.io/badge/Live%20Website-Visit%20Now-8B7355?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live%20Website-Visit%20Now-8B7355?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Live Website"/>   \</a>   \<a href="[https://github.com/ershseth225-blip/Author-website](https://github.com/ershseth225-blip/Author-website)">     \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge\&logo=github)" alt="GitHub Repository"/>   \</a> \</p>
 
-<p align="center">
-  A modern, elegant, and responsive author portfolio website built to establish a digital presence, showcase literary works, and connect with readers.
-</p>
+\<p align="center">   A modern, elegant, and responsive author portfolio website designed to showcase books, writing, biography, and the creative journey of an author. \</p>
 
 ---
 
-## 🌐 About The Project
+## 🌐 Live Website
 
-The **Author Portfolio Website** is a personal website designed for author **Hitesh Sai Koul** to showcase his published books, introduce himself to readers, and share his writing journey.
+\<p align="center">
+&#x20; \<a href="[https://kaisera-umber.vercel.app/](https://kaisera-umber.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Explore%20My%20Website-Click%20Here-9C8065?style=for-the-badge](https://img.shields.io/badge/Explore%20My%20Website-Click%20Here-9C8065?style=for-the-badge)" alt="Explore Website"/>
+&#x20; \</a>
+\</p>
 
-The website provides a clean, minimal, and visually appealing experience, allowing visitors to explore the author's biography, discover his books, and learn more about his literary work.
+🔗 **Live Demo:** [https://kaisera-umber.vercel.app/](https://kaisera-umber.vercel.app/)
 
-This project focuses on creating a professional digital identity for an author through modern web design and user-friendly navigation.
+📂 **GitHub Repository:** [https://github.com/ershseth225-blip/Author-website](https://github.com/ershseth225-blip/Author-website)
 
 ---
 
-## 📖 Featured Book
+## 📖 About The Project
 
-<p align="center">
-  <img src="images/bookcover.png" alt="Maybe I Should Have Never Met You by Hitesh Sai Koul" width="250">
-</p>
+The **Author Portfolio Website** is a personal digital platform created for author **Hitesh Sai Koul** to establish a professional online presence and connect with readers around the world.
 
-<h3 align="center">
-  <i>Maybe I Should Have Never Met You</i>
-</h3>
+The website highlights the author's literary work, personal introduction, writing journey, and published book.
 
-<p align="center">
-  <b>Written by Hitesh Sai Koul</b>
-</p>
+It features a clean, minimal, and visually appealing design that focuses on typography, storytelling, and an elegant reading experience.
 
-<p align="center">
-  <a href="https://www.amazon.in/dp/B0HRT36RH7">
-    <img src="https://img.shields.io/badge/Buy%20on-Amazon-orange?style=for-the-badge&logo=amazon" alt="Buy on Amazon">
-  </a>
-</p>
+This project combines creativity and web development to create a digital space where readers can discover the author's work and learn more about the person behind the stories.
+
+---
+
+## 📚 Featured Book
+
+### Maybe I Should Have Never Met You
+
+\<p align="center">
+&#x20; \<a href="[https://www.amazon.in/dp/B0HRT36RH7](https://www.amazon.in/dp/B0HRT36RH7)">
+&#x20;   \<img src="images/bookcover.png" alt="Maybe I Should Have Never Met You — Book Cover" width="280"/>
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<b>Written by Hitesh Sai Koul\</b>
+\</p>
+
+A story exploring emotions, relationships, unforgettable connections, and the complexities of love.
+
+📕 **Discover the Book:** [Amazon](https://www.amazon.in/dp/B0HRT36RH7)
 
 ---
 
 ## ✨ Features
 
-- 🖋️ **Author Introduction** – A dedicated section introducing the author.
-- 📚 **Book Showcase** – Display of published books and literary works.
-- 👤 **About the Author** – Information about the author's background and writing journey.
-- 🎨 **Modern UI Design** – Clean, elegant, and aesthetically pleasing interface.
-- 📱 **Responsive Design** – Optimized for desktop, tablet, and mobile devices.
-- 🔗 **Social Media Integration** – Connect with the author through social platforms.
-- 📩 **Contact Section** – A way for readers to reach out.
-- 🌍 **Digital Author Presence** – A professional platform for readers worldwide.
+- 🖋️ **Author Introduction** — A personal introduction to the author.
+- 📚 **Book Showcase** — Dedicated presentation of the author's published book.
+- 👤 **About the Author** — Information about the author's background and writing journey.
+- 🎨 **Elegant UI Design** — A modern, minimal, and aesthetically pleasing interface.
+- 📱 **Responsive Layout** — Designed to work across desktop, tablet, and mobile devices.
+- 🔗 **Social Media Integration** — Connect with the author through social platforms.
+- 📩 **Contact Section** — A way for readers to reach out.
+- 🌍 **Professional Online Presence** — A personal website for readers worldwide.
+- 🚀 **Live Deployment** — Hosted and accessible through Vercel.
 
 ---
 
-## 🎯 Project Objectives
+## 🛠️ Technologies Used
 
-- Create a professional online presence for an author.
-- Showcase published books and creative writing.
-- Connect authors with readers.
-- Promote literary works through a personal website.
-- Build a modern and responsive web development project.
-
----
-
-## 🛠️ Tech Stack
-
-The website is developed using modern web technologies.
-
-| Technology | Purpose |
-|---|---|
-| HTML5 | Website structure |
-| CSS3 | Styling and visual design |
-| JavaScript | Interactive functionality |
-| Git | Version control |
-| GitHub | Repository hosting |
+| Technology | Purpose                            |
+| ---------- | ---------------------------------- |
+| HTML5      | Website structure                  |
+| CSS3       | Styling, layout, and visual design |
+| JavaScript | Interactive functionality          |
+| React.js   | Component-based UI development     |
+| Git        | Version control                    |
+| GitHub     | Source code hosting                |
+| Vercel     | Website deployment                 |
 
 ---
 
 ## 📂 Project Structure
 
 ```text
-author-website/
+Author-website/
 │
-├── index.html
-├── style.css
-├── script.js
+├── hitesh-author/
+│   ├── src/
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   └── ...
+│   │
+│   ├── public/
+│   │   └── ...
+│   │
+│   ├── package.json
+│   └── ...
 │
 ├── images/
-│   ├── author.jpg
-│   ├── book-cover.jpg
-│   └── background.jpg
+│   └── bookcover.png
 │
-└── README.md
+├── public/
+│   └── ...
+│
+├── index.html
+├── README.md
+└── nile.md
 ```
 
-*Note: The project structure may vary depending on the implementation.*
+*Note: The exact structure may vary based on the latest project files.*
 
 ---
 
@@ -104,70 +116,110 @@ author-website/
 
 Follow these steps to run the project locally.
 
+### Prerequisites
+
+Make sure you have installed:
+
+- [Node.js](https://nodejs.org/)
+- [Git](https://git-scm.com/)
+- [Visual Studio Code](https://code.visualstudio.com/)
+
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git clone https://github.com/ershseth225-blip/Author-website.git
 ```
 
-### 2. Navigate to the Project Directory
+### 2. Navigate to the Project
 
 ```bash
-cd YOUR-REPOSITORY
+cd Author-website
 ```
 
-### 3. Open the Website
+### 3. Navigate to the Website Folder
 
-Open the `index.html` file in your browser.
+```bash
+cd hitesh-author
+```
 
-Alternatively, use the Live Server extension in Visual Studio Code.
+### 4. Install Dependencies
+
+```bash
+npm install
+```
+
+### 5. Start the Development Server
+
+```bash
+npm run dev
+```
+
+### 6. Open in Browser
+
+Open the local URL provided by Vite in your terminal.
+
+Usually:
+
+```text
+http://localhost:5173/
+```
 
 ---
 
-## 💻 Installation Requirements
+## 🌍 Deployment
 
-- Visual Studio Code
-- Modern Web Browser
-- Git
-- Live Server Extension (Optional)
+This website is deployed using **Vercel**.
+
+Vercel provides a simple and efficient platform for deploying frontend applications and hosting modern web projects.
+
+🔗 **Live Website:** [https://kaisera-umber.vercel.app/](https://kaisera-umber.vercel.app/)
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 About the Author
 
 ### Hitesh Sai Koul
 
-Author of *Maybe I Should Have Never Met You* and an aspiring software developer passionate about creativity, technology, and building meaningful digital experiences.
+Hitesh Sai Koul is an author and aspiring software developer interested in storytelling, creativity, and technology.
 
-- **GitHub:** [Visit My GitHub](https://github.com/YOUR-USERNAME)
-- **Book:** [Maybe I Should Have Never Met You](https://www.amazon.in/dp/B0HRT36RH7)
+He is the author of *Maybe I Should Have Never Met You* and enjoys building modern web experiences while exploring the world of writing and software development.
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/ershseth225-blip](https://github.com/ershseth225-blip)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile"/>
+&#x20; \</a>
+&#x20; \<a href="[https://kaisera-umber.vercel.app/](https://kaisera-umber.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-8B7355?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Portfolio-Visit%20Website-8B7355?style=for-the-badge\&logo=vercel)" alt="Portfolio"/>
+&#x20; \</a>
+\</p>
 
 ---
 
 ## 🤝 Contributing
 
-Contributions, suggestions, and feedback are welcome.
+Suggestions, improvements, and feedback are welcome.
 
-If you would like to improve this project:
+If you would like to contribute:
 
-1. Fork the repository.
+1. Fork this repository.
 2. Create a new branch.
 3. Make your changes.
 4. Commit your changes.
-5. Submit a Pull Request.
+5. Push your branch.
+6. Submit a Pull Request.
 
 ---
 
 ## 📄 License
 
-This project is created for personal portfolio and educational purposes.
+This project is licensed under the MIT License.
 
 ---
 
-<p align="center">
-  <b>✨ Designed & Developed with Creativity by Hitesh Sai Koul ✨</b>
-</p>
+\<p align="center">
+&#x20; \<b>Designed & Developed by Hitesh Sai Koul\</b>
+\</p>
 
-<p align="center">
-  📚 Every story deserves a place in the world.
-</p>
+\<p align="center">
+&#x20; ✨ Every story deserves a place in the world. ✨
+\</p>
