@@ -22,15 +22,21 @@ This project focuses on creating a professional digital identity for an author t
 
 ## 📖 Featured Book
 
-### *Maybe I Should Have Never Met You*
+<p align="center">
+  <img src="images/book-cover.jpg" alt="Maybe I Should Have Never Met You by Hitesh Sai Koul" width="250">
+</p>
 
-The website features the novel *Maybe I Should Have Never Met You*, written by Hitesh Sai Koul.
+<h3 align="center">
+  <i>Maybe I Should Have Never Met You</i>
+</h3>
 
-Readers can discover the book and explore its details through the website.
+<p align="center">
+  <b>Written by Hitesh Sai Koul</b>
+</p>
 
 <p align="center">
   <a href="https://www.amazon.in/dp/B0HRT36RH7">
-    <b>📚 Discover the Book on Amazon</b>
+    <img src="https://img.shields.io/badge/Buy%20on-Amazon-orange?style=for-the-badge&logo=amazon" alt="Buy on Amazon">
   </a>
 </p>
 
