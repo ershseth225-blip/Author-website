@@ -133,16 +133,6 @@ Alternatively, use the Live Server extension in Visual Studio Code.
 
 ---
 
-## 📸 Website Preview
-
-Add screenshots of your website here to showcase its design.
-
-```markdown
-![Homepage](images/website-preview.png)
-```
-
----
-
 ## 👨‍💻 Author
 
 ### Hitesh Sai Koul
