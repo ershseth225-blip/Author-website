@@ -1,19 +1,12 @@
 # ✍️ Hitesh Sai Koul — Author Portfolio
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Author-Hitesh%20Sai%20Koul-9C8065?style=for-the-badge" alt="Author"/>
   <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
   <img src="https://img.shields.io/badge/Deployed-Vercel-black?style=for-the-badge&logo=vercel" alt="Vercel"/>
 </p>
 
 <p align="center">
   <b>A digital space for stories, books, creativity, and the journey of an author.</b>
-</p>
-
-<p align="center">
-  <a href="https://kaisera-umber.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_LIVE_WEBSITE-Visit_Portfolio-9C8065?style=for-the-badge" alt="Live Website"/>
-  </a>
 </p>
 
 ---
