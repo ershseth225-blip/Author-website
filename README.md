@@ -23,7 +23,7 @@ This project focuses on creating a professional digital identity for an author t
 ## 📖 Featured Book
 
 <p align="center">
-  <img src="images/book-cover.jpg" alt="Maybe I Should Have Never Met You by Hitesh Sai Koul" width="250">
+  <img src="images/bookcover.png" alt="Maybe I Should Have Never Met You by Hitesh Sai Koul" width="250">
 </p>
 
 <h3 align="center">
