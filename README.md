@@ -205,7 +205,7 @@ https://vercel.com/
 
 <p align="center">
   <a href="https://www.instagram.com/hitesh.ofc">
-  <img src="https://img.shields.io/badge/Instagram-%40hitesh.ofc-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  <img src="https://img.shields.io/badge/INSTAGRAM-hitesh.ofc-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
   <a href="mailto:hiteshkoul225@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
