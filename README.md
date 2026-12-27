@@ -1,82 +1,108 @@
-# ✍️ Hitesh Sai Koul — Author Portfolio Website
+# ✍️ Hitesh Sai Koul — Author Portfolio
 
-\<p align="center">   \<a href="[https://kaisera-umber.vercel.app/](https://kaisera-umber.vercel.app/)">     \<img src="[https://img.shields.io/badge/Live%20Website-Visit%20Now-8B7355?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live%20Website-Visit%20Now-8B7355?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Live Website"/>   \</a>   \<a href="[https://github.com/ershseth225-blip/Author-website](https://github.com/ershseth225-blip/Author-website)">     \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge\&logo=github)" alt="GitHub Repository"/>   \</a> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Author-Hitesh%20Sai%20Koul-9C8065?style=for-the-badge" alt="Author"/>
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/Deployed-Vercel-black?style=for-the-badge&logo=vercel" alt="Vercel"/>
+</p>
 
-\<p align="center">   A modern, elegant, and responsive author portfolio website designed to showcase books, writing, biography, and the creative journey of an author. \</p>
+<p align="center">
+  <b>A digital space for stories, books, creativity, and the journey of an author.</b>
+</p>
+
+<p align="center">
+  <a href="https://kaisera-umber.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_LIVE_WEBSITE-Visit_Portfolio-9C8065?style=for-the-badge" alt="Live Website"/>
+  </a>
+</p>
 
 ---
 
 ## 🌐 Live Website
 
-\<p align="center">
-&#x20; \<a href="[https://kaisera-umber.vercel.app/](https://kaisera-umber.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Explore%20My%20Website-Click%20Here-9C8065?style=for-the-badge](https://img.shields.io/badge/Explore%20My%20Website-Click%20Here-9C8065?style=for-the-badge)" alt="Explore Website"/>
-&#x20; \</a>
-\</p>
+**Explore the website:**  
+https://kaisera-umber.vercel.app/
 
-🔗 **Live Demo:** [https://kaisera-umber.vercel.app/](https://kaisera-umber.vercel.app/)
-
-📂 **GitHub Repository:** [https://github.com/ershseth225-blip/Author-website](https://github.com/ershseth225-blip/Author-website)
+**GitHub Repository:**  
+https://github.com/ershseth225-blip/Author-website
 
 ---
 
 ## 📖 About The Project
 
-The **Author Portfolio Website** is a personal digital platform created for author **Hitesh Sai Koul** to establish a professional online presence and connect with readers around the world.
+Welcome to the personal author portfolio website of **Hitesh Sai Koul**.
 
-The website highlights the author's literary work, personal introduction, writing journey, and published book.
+This website is a personal platform created to showcase the author's identity, published literary work, and creative journey.
 
-It features a clean, minimal, and visually appealing design that focuses on typography, storytelling, and an elegant reading experience.
+Designed with a modern and minimal aesthetic, the website focuses on elegant typography, clean layouts, and a visually engaging experience.
 
-This project combines creativity and web development to create a digital space where readers can discover the author's work and learn more about the person behind the stories.
+The platform allows readers to discover the author's book, learn more about the writer, and connect through social media and email.
+
+The project combines web development with the art of storytelling to create a professional online presence for an independent author.
 
 ---
 
 ## 📚 Featured Book
 
-### Maybe I Should Have Never Met You
+<p align="center">
+  <img src="images/bookcover.png" alt="Maybe I Should Have Never Met You Book Cover" width="300"/>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://www.amazon.in/dp/B0HRT36RH7](https://www.amazon.in/dp/B0HRT36RH7)">
-&#x20;   \<img src="images/bookcover.png" alt="Maybe I Should Have Never Met You — Book Cover" width="280"/>
-&#x20; \</a>
-\</p>
+<h3 align="center">Maybe I Should Have Never Met You</h3>
 
-\<p align="center">
-&#x20; \<b>Written by Hitesh Sai Koul\</b>
-\</p>
+<p align="center">
+  <b>A novel written by Hitesh Sai Koul</b>
+</p>
 
-A story exploring emotions, relationships, unforgettable connections, and the complexities of love.
+Some connections are unforgettable. Some stories stay with us long after the final page.
 
-📕 **Discover the Book:** [Amazon](https://www.amazon.in/dp/B0HRT36RH7)
+Discover the author's published novel.
+
+<p align="center">
+  <a href="https://www.amazon.in/dp/B0HRT36RH7">
+    <img src="https://img.shields.io/badge/AMAZON_INDIA-Get_The_Book-orange?style=for-the-badge&logo=amazon" alt="Amazon India"/>
+  </a>
+  <a href="https://a.co/d/09SmWzAS">
+    <img src="https://img.shields.io/badge/KINDLE_&_PAPERBACK-International-232F3E?style=for-the-badge&logo=amazon" alt="International Book Link"/>
+  </a>
+</p>
 
 ---
 
 ## ✨ Features
 
-- 🖋️ **Author Introduction** — A personal introduction to the author.
-- 📚 **Book Showcase** — Dedicated presentation of the author's published book.
-- 👤 **About the Author** — Information about the author's background and writing journey.
-- 🎨 **Elegant UI Design** — A modern, minimal, and aesthetically pleasing interface.
-- 📱 **Responsive Layout** — Designed to work across desktop, tablet, and mobile devices.
-- 🔗 **Social Media Integration** — Connect with the author through social platforms.
-- 📩 **Contact Section** — A way for readers to reach out.
-- 🌍 **Professional Online Presence** — A personal website for readers worldwide.
-- 🚀 **Live Deployment** — Hosted and accessible through Vercel.
+- **Author Portfolio:** Personal website showcasing the author's identity.
+- **Book Showcase:** Dedicated section for the published novel.
+- **Book Cover Display:** Visual presentation of the book cover.
+- **Modern UI:** Minimal, elegant, and editorial-inspired design.
+- **Responsive Design:** Adaptable layout for different screen sizes.
+- **About the Author:** Introduction and author background.
+- **Contact Section:** Direct communication through email.
+- **Social Media Integration:** Instagram profile connection.
+- **Amazon Integration:** Direct links to book purchase pages.
+- **React-Based Architecture:** Component-driven frontend.
+- **Vercel Deployment:** Accessible online through a live website.
 
 ---
 
 ## 🛠️ Technologies Used
 
-| Technology | Purpose                            |
-| ---------- | ---------------------------------- |
-| HTML5      | Website structure                  |
-| CSS3       | Styling, layout, and visual design |
-| JavaScript | Interactive functionality          |
-| React.js   | Component-based UI development     |
-| Git        | Version control                    |
-| GitHub     | Source code hosting                |
-| Vercel     | Website deployment                 |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,vite,git,github,vercel,vscode" alt="Technologies"/>
+</p>
+
+| Technology | Purpose |
+|---|---|
+| React.js | Building the user interface |
+| JSX | Creating React components |
+| JavaScript | Interactive functionality |
+| HTML5 | Website structure |
+| CSS3 | Styling and layout |
+| Vite | Development server and build tool |
+| Git | Version control |
+| GitHub | Source code management |
+| Vercel | Hosting and deployment |
+| VS Code | Development environment |
 
 ---
 
@@ -85,34 +111,27 @@ A story exploring emotions, relationships, unforgettable connections, and the co
 ```text
 Author-website/
 │
-├── hitesh-author/
-│   ├── src/
-│   │   ├── App.jsx
-│   │   ├── App.css
-│   │   └── ...
-│   │
-│   ├── public/
-│   │   └── ...
-│   │
-│   ├── package.json
-│   └── ...
-│
 ├── images/
 │   └── bookcover.png
 │
 ├── public/
+│
+├── src/
+│   ├── App.jsx
+│   ├── App.css
 │   └── ...
 │
 ├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
 ├── README.md
-└── nile.md
+└── .gitignore
 ```
-
-*Note: The exact structure may vary based on the latest project files.*
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Installation & Setup
 
 Follow these steps to run the project locally.
 
@@ -120,9 +139,10 @@ Follow these steps to run the project locally.
 
 Make sure you have installed:
 
-- [Node.js](https://nodejs.org/)
-- [Git](https://git-scm.com/)
-- [Visual Studio Code](https://code.visualstudio.com/)
+- Node.js
+- npm
+- Git
+- Visual Studio Code
 
 ### 1. Clone the Repository
 
@@ -130,33 +150,27 @@ Make sure you have installed:
 git clone https://github.com/ershseth225-blip/Author-website.git
 ```
 
-### 2. Navigate to the Project
+### 2. Navigate to the Project Directory
 
 ```bash
 cd Author-website
 ```
 
-### 3. Navigate to the Website Folder
-
-```bash
-cd hitesh-author
-```
-
-### 4. Install Dependencies
+### 3. Install Dependencies
 
 ```bash
 npm install
 ```
 
-### 5. Start the Development Server
+### 4. Start the Development Server
 
 ```bash
 npm run dev
 ```
 
-### 6. Open in Browser
+### 5. Open the Website
 
-Open the local URL provided by Vite in your terminal.
+Open the local development URL shown in the terminal.
 
 Usually:
 
@@ -166,60 +180,77 @@ http://localhost:5173/
 
 ---
 
+## 🖼️ Website Preview
+
+<p align="center">
+  <a href="https://kaisera-umber.vercel.app/">
+    <img src="https://image.thum.io/get/width/1200/crop/800/https://kaisera-umber.vercel.app/" alt="Author Website Preview" width="100%"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>Visit the live website to explore the complete design.</i>
+</p>
+
+---
+
 ## 🌍 Deployment
 
-This website is deployed using **Vercel**.
+The website is deployed using **Vercel**.
 
-Vercel provides a simple and efficient platform for deploying frontend applications and hosting modern web projects.
+The deployment provides a publicly accessible version of the project.
 
-🔗 **Live Website:** [https://kaisera-umber.vercel.app/](https://kaisera-umber.vercel.app/)
+**Live Website:**  
+https://kaisera-umber.vercel.app/
 
----
-
-## 👨‍💻 About the Author
-
-### Hitesh Sai Koul
-
-Hitesh Sai Koul is an author and aspiring software developer interested in storytelling, creativity, and technology.
-
-He is the author of *Maybe I Should Have Never Met You* and enjoys building modern web experiences while exploring the world of writing and software development.
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/ershseth225-blip](https://github.com/ershseth225-blip)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile"/>
-&#x20; \</a>
-&#x20; \<a href="[https://kaisera-umber.vercel.app/](https://kaisera-umber.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-8B7355?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Portfolio-Visit%20Website-8B7355?style=for-the-badge\&logo=vercel)" alt="Portfolio"/>
-&#x20; \</a>
-\</p>
+**Deployment Platform:**  
+https://vercel.com/
 
 ---
 
-## 🤝 Contributing
+## 📬 Connect With Me
 
-Suggestions, improvements, and feedback are welcome.
+<p align="center">
+  <a href="https://www.instagram.com/hitesh.ofc/">
+    <img src="https://img.shields.io/badge/Instagram-hitesh.ofc-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="mailto:hiteshkoul225@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/ershseth225-blip">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
-If you would like to contribute:
+---
 
-1. Fork this repository.
-2. Create a new branch.
-3. Make your changes.
-4. Commit your changes.
-5. Push your branch.
-6. Submit a Pull Request.
+## 👨‍💻 Author
+
+**Hitesh Sai Koul**
+
+Author | B.Tech CSE Student | Web Developer
+
+- Portfolio: https://kaisera-umber.vercel.app/
+- GitHub: https://github.com/ershseth225-blip
+- Instagram: https://www.instagram.com/hitesh.ofc/
+- Email: hiteshkoul225@gmail.com
 
 ---
 
 ## 📄 License
 
-This project is licensed under the MIT License.
+This project is created for personal portfolio and educational purposes.
 
 ---
 
-\<p align="center">
-&#x20; \<b>Designed & Developed by Hitesh Sai Koul\</b>
-\</p>
+<p align="center">
+  <b>Designed & Developed by Hitesh Sai Koul</b>
+</p>
 
-\<p align="center">
-&#x20; ✨ Every story deserves a place in the world. ✨
-\</p>
+<p align="center">
+  <i>Every story begins with a thought. Every thought deserves to be written.</i>
+</p>
+
+<p align="center">
+  ⭐ If you like this project, consider giving it a star!
+</p>
